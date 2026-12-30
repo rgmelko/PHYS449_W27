@@ -6,45 +6,13 @@ A Python script that simulates the 2D Ising model with the Metropolis algorithm.
 
 Python 3 with numpy and matplotlib.
 
-<details>
-<summary>New to installing Python packages?</summary>
-
-1. Check that Python is installed. Try
-
-   ```bash
-   python3 --version
-   ```
-
-   or
-
-   ```bash
-   python --version
-   ```
-
-   If neither command is found, install Python from [python.org](https://www.python.org/downloads/).
-
-2. Make a virtual environment in this folder and activate it:
-
-   ```bash
-   python3 -m venv .venv
-   source .venv/bin/activate
-   ```
-
-   On Windows, the second line is `.venv\Scripts\activate`.
-
-3. Install the two packages:
-
-   ```bash
-   python -m pip install numpy matplotlib
-   ```
-
-Activate the virtual environment again whenever you open a new terminal:
+If you don't have the two packages, install them:
 
 ```bash
-source .venv/bin/activate
+python -m pip install numpy matplotlib
 ```
 
-</details>
+Use `python3` if `python` is not found. If pip refuses with an `externally-managed-environment` error, ask your agent to set up a virtual environment in this folder.
 
 ## Running it
 
